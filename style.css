@@ -26,7 +26,7 @@ html.landing body {
   font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   background:
     linear-gradient(180deg, rgba(2, 6, 16, .38), rgba(2, 7, 19, .82)),
-    url("ghosthash-bg.png") center center / cover fixed,
+    url("ghosthash-bg.PNG") center center / cover fixed,
     #050914;
 }
 
@@ -62,7 +62,7 @@ html.landing body {
   height: 48px;
   flex: 0 0 48px;
   border-radius: 50%;
-  background: url("ghosthash-logo.jpeg") center / cover no-repeat;
+  background: url("ghosthash-logo.JPG") center / cover no-repeat;
   border: 1px solid rgba(166, 112, 255, .7);
   box-shadow: 0 0 18px rgba(160, 85, 255, .35);
 }
