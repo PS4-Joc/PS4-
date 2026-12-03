@@ -26,7 +26,7 @@ html.landing body {
   font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   background:
     linear-gradient(180deg, rgba(2, 6, 16, .38), rgba(2, 7, 19, .82)),
-    url("ghosthash-bg.webp") center center / cover fixed,
+    url("ghosthash-bg.png") center center / cover fixed,
     #050914;
 }
 
