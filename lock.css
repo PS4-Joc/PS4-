@@ -1,0 +1,110 @@
+/* GhostHash landing lock panel */
+.lock-wrap {
+  position: relative;
+  display: flex;
+  flex: 0 0 270px;
+  min-height: 360px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  overflow: hidden;
+  border-right: 1px solid rgba(55, 145, 255, .24);
+  background:
+    radial-gradient(circle at 50% 42%, rgba(0, 119, 255, .24), transparent 48%),
+    linear-gradient(160deg, rgba(4, 18, 42, .95), rgba(3, 8, 20, .96));
+}
+
+.lock-wrap::before,
+.lock-wrap::after {
+  position: absolute;
+  content: "";
+  width: 190px;
+  height: 190px;
+  border: 1px solid rgba(62, 151, 255, .13);
+  border-radius: 50%;
+}
+
+.lock-wrap::after {
+  width: 245px;
+  height: 245px;
+}
+
+.padlock {
+  position: relative;
+  z-index: 1;
+  width: 104px;
+  height: 116px;
+  filter: drop-shadow(0 0 18px rgba(0, 125, 255, .38));
+}
+
+.padlock .shackle {
+  position: absolute;
+  top: 0;
+  left: 24px;
+  width: 56px;
+  height: 58px;
+  border: 9px solid #65baff;
+  border-bottom: 0;
+  border-radius: 30px 30px 0 0;
+}
+
+.padlock .body {
+  position: absolute;
+  left: 7px;
+  bottom: 0;
+  width: 90px;
+  height: 73px;
+  border: 1px solid #8acaff;
+  border-radius: 15px;
+  background: linear-gradient(145deg, #168cff, #06449e 72%);
+  box-shadow: inset 0 1px rgba(255,255,255,.28), 0 8px 26px rgba(0, 90, 220, .28);
+}
+
+.padlock .hole {
+  position: absolute;
+  top: 20px;
+  left: 37px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #06162d;
+}
+
+.padlock .slot {
+  position: absolute;
+  top: 32px;
+  left: 42px;
+  width: 7px;
+  height: 18px;
+  border-radius: 5px;
+  background: #06162d;
+}
+
+.lock-caption {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  color: #83c9ff;
+  font-family: Consolas, monospace;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .24em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 680px) {
+  .lock-wrap {
+    flex-basis: auto;
+    min-height: 155px;
+    border-right: 0;
+    border-bottom: 1px solid rgba(55, 145, 255, .24);
+  }
+
+  .padlock {
+    transform: scale(.72);
+    margin: -12px 0;
+  }
+
+  .lock-caption { font-size: 10px; }
+}
